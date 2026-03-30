@@ -1,0 +1,8 @@
+0000000000000000000000000000000000000000 29a9f7744ebf6dffabd043c076584c4077705a93 wslider <wslider2000@gmail.com> 1774109626 -0400	commit (initial): first commit
+29a9f7744ebf6dffabd043c076584c4077705a93 29a9f7744ebf6dffabd043c076584c4077705a93 wslider <wslider2000@gmail.com> 1774109626 -0400	Branch: renamed refs/heads/main to refs/heads/main
+29a9f7744ebf6dffabd043c076584c4077705a93 de0f06814a6ad1c3969e688e59b45c0bda946c88 wslider <wslider2000@gmail.com> 1774109970 -0400	commit: created jupyter notebook for program
+de0f06814a6ad1c3969e688e59b45c0bda946c88 11463fd9ac73aa281c72caf6b599819a9a8ed141 wslider <wslider2000@gmail.com> 1774127735 -0400	commit: moved code from jupyter notebook to python file. working version 1
+11463fd9ac73aa281c72caf6b599819a9a8ed141 fc2f7e1c77b1221e9b97e05090fd9db460209f3b wslider <wslider2000@gmail.com> 1774128112 -0400	commit: added readme for version 1
+fc2f7e1c77b1221e9b97e05090fd9db460209f3b 1ab7558d5799d2b9b5d7584c1aba5a55dd5bf892 wslider <wslider2000@gmail.com> 1774128165 -0400	commit: updated readme
+1ab7558d5799d2b9b5d7584c1aba5a55dd5bf892 58a8ab164831a372eedfe1dc342ba942e4275a49 wslider <wslider2000@gmail.com> 1774128245 -0400	commit: removed .ipynb file
+58a8ab164831a372eedfe1dc342ba942e4275a49 9169c38b9f1df7f0ae8f0a9b15f1c27b4ac9fc37 wslider <wslider2000@gmail.com> 1774880386 -0400	commit: added rename_file_datestamp.py to rename files in folder
