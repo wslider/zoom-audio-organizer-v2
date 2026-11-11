@@ -65,71 +65,22 @@ C:\Users\wslid\Documents\
    - Or open a terminal/command prompt and run:
 
      ```bash
-     python move-zoom-m4a.py
+     python run_zoom_organizer.py
      ```
 
-     (or `py move-zoom-m4a.py` on Windows)
-
-## Script – Version 1
-
-```python
-import os
-import shutil
-from pathlib import Path
-
-def move_zoom_m4a_files() -> None:
-    # ── Customize these paths if your Zoom folder is located elsewhere ──
-    zoom_folder       = Path(r"C:\Users\wslid\Documents\Zoom")
-    destination_folder = zoom_folder.parent / "d365_audio"
-    # ────────────────────────────────────────────────────────────────────
-
-    if not zoom_folder.is_dir():
-        print(f"Error: Zoom folder not found → {zoom_folder}")
-        return
-    
-    destination_folder.mkdir(exist_ok=True)
-    print(f"Collecting .m4a files from: {zoom_folder}")
-    print(f"→ Moving them to:        {destination_folder}\n")
-
-    moved = 0
-    failed = 0
-
-    for src_path in zoom_folder.rglob("*.m4a"):
-        if not src_path.is_file():
-            continue
-
-        filename = src_path.name 
-        dest_path = destination_folder / filename
-
-        try:
-            shutil.move(src_path, dest_path)
-            print(f"Moved: {src_path.relative_to(zoom_folder)} → {dest_path.name}")
-            moved += 1
-        except Exception as e:
-            print(f"Failed: {filename}  →  {e}")
-            failed += 1
-
-    print("\n" + "═" * 60)
-    print("Finished moving Zoom .m4a files")
-    print(f"• Successfully moved : {moved}")
-    print(f"• Failed / skipped   : {failed}")
-    print(f"• Final location     : {destination_folder}")
-    print("═" * 60)
+     (or `py run_zoom_organizer.py` on Windows)
 
 
-if __name__ == "__main__":
-    move_zoom_m4a_files()
 ```
 
 ## Important Notes & Warnings
 
-- The script **moves** files (they are removed from the original Zoom subfolders).
+- The script **moves** files (they are removed from the original Zoom subfolders) and renames them with a timestamp.
 - Zoom typically names all audio recordings `audio.m4a` → name conflicts are very common.
 - In Version 1, duplicate filenames get a simple `(1)`, `(2)`, etc. suffix.
 - Always **back up** important recordings before running the script for the first time.
-- If you have many files and want to preview what would happen without moving anything, let me know — we can add a dry-run mode.
  
-Last updated: March 2025
+Last updated: November 2026
 ```
 
 You can copy the entire content above into a file named `README.md` in the same folder as your script.

@@ -17,9 +17,7 @@ def rename_files():
 
         try:
             # modification time (more reliable for audio files)
-            timestamp = file.stat().st_mtime
-            
-           
+            timestamp = os.path.getctime(file)
             dt = datetime.fromtimestamp(timestamp)
             new_name = dt.strftime("d365-audio-%Y-%m-%d_%H-%M-%S.m4a")
 

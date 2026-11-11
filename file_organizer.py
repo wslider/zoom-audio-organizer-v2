@@ -2,9 +2,8 @@ import os
 import shutil
 
 from pathlib import Path
-import datetime
 
-def move_zoom_m4a_files() -> None:
+def move_zoom_m4a_files():
 
     zoom_folder = Path(r"C:\Users\wslid\Documents\Zoom")
     destination_folder = zoom_folder.parent / "d365_audio"
@@ -20,13 +19,9 @@ def move_zoom_m4a_files() -> None:
     for src_path in zoom_folder.rglob("*.m4a"):
         if not src_path.is_file():
             continue
-
+        
         filename = src_path.name 
-        timestamp = filename.stat().st_ctime
         dest_path = destination_folder / filename
-        old_name = filename
-        new_name = f"{timestamp}.m4a"
-        os.rename(old_name, new_name) 
 
         try:
             shutil.move(src_path, dest_path)
